@@ -1,0 +1,6 @@
+hostname,ip,device_type,username,password
+CISCO-R1,192.0.2.11,cisco_ios,admin,LabPass123
+CISCO-R2,192.0.2.12,cisco_ios,admin,LabPass123
+NOKIA-PE1,192.0.2.21,nokia_sros,admin,LabPass123
+NOKIA-PE2,192.0.2.22,nokia_sros,admin,LabPass123
+LAB-DOWN,192.0.2.99,cisco_ios,admin,LabPass123
