@@ -1,0 +1,148 @@
+{
+  "devices": [
+    {
+      "hostname": "CISCO-R1",
+      "ip": "192.0.2.11",
+      "platform": "Cisco IOS XE",
+      "status": "PASS",
+      "alerts": 0,
+      "cpu": "12%"
+    },
+    {
+      "hostname": "CISCO-R2",
+      "ip": "192.0.2.12",
+      "platform": "Cisco IOS XE",
+      "status": "ALERT",
+      "alerts": 3,
+      "cpu": "91%"
+    },
+    {
+      "hostname": "NOKIA-PE1",
+      "ip": "192.0.2.21",
+      "platform": "Nokia SR-OS",
+      "status": "PASS",
+      "alerts": 0,
+      "cpu": "10%"
+    },
+    {
+      "hostname": "NOKIA-PE2",
+      "ip": "192.0.2.22",
+      "platform": "Nokia SR-OS",
+      "status": "ALERT",
+      "alerts": 2,
+      "cpu": "18%"
+    },
+    {
+      "hostname": "LAB-DOWN",
+      "ip": "192.0.2.99",
+      "platform": "Cisco IOS XE",
+      "status": "ALERT",
+      "alerts": 1,
+      "cpu": "—"
+    }
+  ],
+  "baselineFindings": [
+    {
+      "device": "CISCO-R2",
+      "check": "BGP",
+      "item": "10.0.0.3",
+      "value": "Idle (Admin)",
+      "status": "ALERT"
+    },
+    {
+      "device": "CISCO-R2",
+      "check": "CPU",
+      "item": "5-min average",
+      "value": "91%",
+      "status": "ALERT"
+    },
+    {
+      "device": "CISCO-R2",
+      "check": "Interface",
+      "item": "GigabitEthernet0/1",
+      "value": "down/down",
+      "status": "ALERT"
+    },
+    {
+      "device": "NOKIA-PE2",
+      "check": "IS-IS",
+      "item": "P2-CORE via to-P2",
+      "value": "Down",
+      "status": "ALERT"
+    },
+    {
+      "device": "NOKIA-PE2",
+      "check": "Interface",
+      "item": "1/1/2",
+      "value": "link=No, state=Down",
+      "status": "ALERT"
+    },
+    {
+      "device": "LAB-DOWN",
+      "check": "Connectivity",
+      "item": "SSH",
+      "value": "Timeout / unreachable",
+      "status": "ALERT"
+    }
+  ],
+  "postChangeFindings": [
+    {
+      "device": "CISCO-R2",
+      "check": "BGP",
+      "item": "10.0.0.3",
+      "value": "Idle (Admin)",
+      "status": "ALERT"
+    },
+    {
+      "device": "CISCO-R2",
+      "check": "CPU",
+      "item": "5-min average",
+      "value": "91%",
+      "status": "ALERT"
+    },
+    {
+      "device": "CISCO-R2",
+      "check": "Interface",
+      "item": "GigabitEthernet0/1",
+      "value": "down/down",
+      "status": "ALERT"
+    },
+    {
+      "device": "NOKIA-PE2",
+      "check": "IS-IS",
+      "item": "P2-CORE via to-P2",
+      "value": "Down",
+      "status": "ALERT"
+    },
+    {
+      "device": "NOKIA-PE2",
+      "check": "Interface",
+      "item": "1/1/2",
+      "value": "link=No, state=Down",
+      "status": "ALERT"
+    },
+    {
+      "device": "LAB-DOWN",
+      "check": "Connectivity",
+      "item": "SSH",
+      "value": "Timeout / unreachable",
+      "status": "ALERT"
+    },
+    {
+      "device": "NOKIA-PE1",
+      "check": "BGP",
+      "item": "10.10.10.102",
+      "value": "Active",
+      "status": "ALERT",
+      "change": "NEW ISSUE"
+    },
+    {
+      "device": "NOKIA-PE1",
+      "check": "IS-IS",
+      "item": "P2-CORE via to-P2",
+      "value": "Missing after change",
+      "status": "ALERT",
+      "change": "MISSING AFTER CHANGE"
+    }
+  ]
+}

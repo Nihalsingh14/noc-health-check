@@ -26,6 +26,14 @@ colour-coded Excel report and pre/post maintenance comparison.
 
 The sample data has deliberate faults, so ALERTs are expected.
 
+## Public mock demo
+The `site/` directory is a static, read-only dashboard using fictional mock results only. It does
+not accept router addresses or credentials and cannot open SSH connections.
+
+To publish it on Render, connect this repository in the Render dashboard and create a Static Site
+from the included `render.yaml` Blueprint. The deployed page is a demonstration; use the CLI above
+from a trusted machine on the network to check real devices.
+
 ## 2. Cisco DevNet Always-On Sandbox
 1. Sign in at https://devnetsandbox.cisco.com with a free Cisco account.
 2. Launch the Catalyst 8000 Always-On sandbox.
